@@ -2,7 +2,6 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { blogPosts } from '@/lib/data'
 import TextReveal from '@/components/ui/TextReveal'
-import SectionReveal from '@/components/ui/SectionReveal'
 import type { BlogPost } from '@/lib/types'
 
 export const metadata: Metadata = {
@@ -123,16 +122,14 @@ export default async function BlogPage({ searchParams }: BlogPageProps) {
               <p className="font-grotesk text-kavka-black/40 text-lg">Brak artykułów w tej kategorii.</p>
             </div>
           ) : (
-            <SectionReveal>
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                {/* Featured post */}
-                {featured && <PostCard post={featured} index={0} featured={rest.length > 0} />}
-                {/* Remaining posts */}
-                {rest.map((post, i) => (
-                  <PostCard key={post.slug} post={post} index={i + 1} />
-                ))}
-              </div>
-            </SectionReveal>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {/* Featured post — spans full width only when there are more posts */}
+              {featured && <PostCard post={featured} index={0} featured={rest.length >= 2} />}
+              {/* Remaining posts */}
+              {rest.map((post, i) => (
+                <PostCard key={post.slug} post={post} index={i + 1} />
+              ))}
+            </div>
           )}
         </div>
       </div>

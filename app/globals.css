@@ -86,7 +86,7 @@ html.lenis body {
 
 /* ─── Typography Scale ───────────────────────────────────────── */
 .text-display {
-  font-size: clamp(4rem, 10vw, 9rem);
+  font-size: clamp(2.25rem, 10vw, 9rem);
   line-height: 0.95;
   letter-spacing: -0.03em;
   font-weight: 700;

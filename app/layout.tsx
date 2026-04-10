@@ -3,7 +3,6 @@ import { Space_Grotesk, Cormorant_Garamond } from 'next/font/google'
 import './globals.css'
 import Navigation from '@/components/layout/Navigation'
 import Footer from '@/components/layout/Footer'
-import PageTransition from '@/components/layout/PageTransition'
 import GrainOverlay from '@/components/ui/GrainOverlay'
 import LenisProvider from '@/components/layout/LenisProvider'
 import MagneticCursor from '@/components/cursor/MagneticCursor'
@@ -45,9 +44,7 @@ export default function RootLayout({
           <GrainOverlay />
           <MagneticCursor />
           <Navigation />
-          <PageTransition>
-            {children}
-          </PageTransition>
+          {children}
           <Footer />
         </LenisProvider>
       </body>
