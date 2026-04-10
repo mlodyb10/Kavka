@@ -129,7 +129,7 @@ export default function ProcessSection() {
                 <div className="grid grid-cols-1 md:grid-cols-[200px_1fr] gap-6 md:gap-16 items-start">
                   {/* Large step number */}
                   <div className="step-number font-cormorant font-bold text-kavka-orange/15 leading-none select-none"
-                    style={{ fontSize: 'clamp(6rem, 12vw, 10rem)' }}
+                    style={{ fontSize: 'clamp(3.5rem, 10vw, 10rem)' }}
                   >
                     {step.number}
                   </div>

@@ -44,7 +44,7 @@ export default function PhilosophySection() {
       >
         <span
           className="font-cormorant font-bold text-kavka-cream leading-none"
-          style={{ fontSize: 'clamp(20rem, 40vw, 55rem)' }}
+          style={{ fontSize: 'clamp(8rem, 40vw, 55rem)' }}
         >
           ◆
         </span>
@@ -63,7 +63,7 @@ export default function PhilosophySection() {
         </motion.p>
 
         {/* Quote */}
-        <div className="mb-6" style={{ fontSize: 'clamp(3.5rem, 8vw, 8rem)', lineHeight: 0.95, letterSpacing: '-0.02em' }}>
+        <div className="mb-4" style={{ fontSize: 'clamp(2.5rem, 8vw, 8rem)', lineHeight: 0.95, letterSpacing: '-0.02em' }}>
           <TextReveal
             text="Każda filiżanka"
             className="font-cormorant font-bold text-kavka-black"
@@ -72,7 +72,7 @@ export default function PhilosophySection() {
             stagger={0.12}
           />
         </div>
-        <div className="mb-16" style={{ fontSize: 'clamp(3.5rem, 8vw, 8rem)', lineHeight: 0.95, letterSpacing: '-0.02em' }}>
+        <div className="mb-14" style={{ fontSize: 'clamp(2.5rem, 8vw, 8rem)', lineHeight: 0.95, letterSpacing: '-0.02em' }}>
           <TextReveal
             text="to podróż."
             className="font-cormorant font-bold text-kavka-orange"
